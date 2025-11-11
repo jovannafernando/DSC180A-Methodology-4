@@ -1,3 +1,4 @@
 remote_theme: pages-themes/modernist@v0.2.0
-   plugins:
+plugins:
    - jekyll-remote-theme
+title: DSC 180A Methodology Assignment 4
